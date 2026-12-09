@@ -1,0 +1,39 @@
+# 迁移
+
+## 在服务器之间迁移
+
+迁移到新服务器本质上就是迁移数据库：
+
+### 备份旧服务器
+
+复制数据库（默认位于 `/etc/huzf/huzf.db`）以及你的证书。参见
+[备份与恢复](ZH-operations-backup-restore)。
+
+### 在新服务器上安装 Huzf
+
+使用相同的安装方式以及兼容的版本。参见
+[安装](ZH-guide-installation)。
+
+### 恢复数据库
+
+停止面板，将数据库放置到位，恢复证书，然后启动面板。同时更新所有与 IP/域名相关的设置。
+
+## 在不同 Huzf 版本之间迁移
+
+在同一后端内，升级通常只需重新运行安装程序或拉取新镜像即可——面板会自行迁移其数据库。如果是跨**大版本**升级，请先阅读
+[版本发布说明](https://github.com/Mr-huzhifei/Huzfvpn/releases)
+并做好备份。
+
+## 从 3x-ui / x-ui 迁移
+
+从上游 3x-ui 或旧版 x-ui 迁移时，安装脚本会自动识别旧的
+`/etc/x-ui`、`x-ui.db`、`/var/log/x-ui` 与旧环境文件并继续使用原有数据；
+`XUI_*` 环境变量仍作为兼容回退保留。将旧版 x-ui 面板的数据库直接导入
+Huzf **不受支持**——两者的数据库结构不同。请全新安装并重新创建入站/客户端，
+同时从旧面板逐一导出分享链接。
+
+> **Warning:**
+> 在任何迁移之前都要先做好备份，并在确认新服务器正常工作之前保持旧服务器继续运行。
+
+---
+[Wiki home](Home) · [Source: 迁移](https://github.com/Mr-huzhifei/Huzfvpn/blob/main/docs/content/docs/zh/help/migration.mdx)
