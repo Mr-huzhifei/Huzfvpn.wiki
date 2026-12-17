@@ -1,5 +1,8 @@
 # Clients API
 
+> 中文入口：[Huzf API 接口总览](ZH-API-Overview)。本页为英文接口明细。
+
+
 Base path: `/panel/api`. Authentication uses a panel session or a scoped Bearer API token.
 
 ## `GET /panel/api/clients/list`
