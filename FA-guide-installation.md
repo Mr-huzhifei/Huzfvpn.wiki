@@ -1,5 +1,8 @@
 # نصب
 
+**语言 / Language:** [فارسی](FA-guide-installation) · [简体中文](ZH-guide-installation) · [English](EN-guide-installation) · [Русский](RU-guide-installation)
+
+
 Huzf روی توزیع‌های رایج Linux و Windows اجرا می‌شود. معماری‌های پشتیبانی‌شده شامل `amd64`، `386`، `arm64`، `armv7`، `armv6`، `armv5` و `s390x` هستند.
 
 > **Warning:**

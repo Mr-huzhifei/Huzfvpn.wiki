@@ -1,5 +1,8 @@
 # Database
 
+**语言 / Language:** [English](EN-reference-database) · [简体中文](ZH-reference-database) · [Русский](RU-reference-database) · [فارسی](FA-reference-database)
+
+
 3x-ui stores everything — inbounds, clients, settings — in a database. You choose
 the backend at install time; both are first-class.
 

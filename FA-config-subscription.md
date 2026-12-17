@@ -1,5 +1,8 @@
 # Subscription
 
+**语言 / Language:** [فارسی](FA-config-subscription) · [简体中文](ZH-config-subscription) · [English](EN-config-subscription) · [Русский](RU-config-subscription)
+
+
 یک **اشتراک** (subscription) یک URL واحد است که همه‌ی پیکربندی‌های یک کلاینت را
 برمی‌گرداند. برنامه‌های کلاینت آن را به‌صورت دوره‌ای تازه‌سازی می‌کنند، بنابراین وقتی
 یک ورودی را تغییر می‌دهید، کلاینت‌ها این تغییر را به‌صورت خودکار دریافت می‌کنند. سرور

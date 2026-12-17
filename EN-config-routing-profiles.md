@@ -1,5 +1,8 @@
 # Routing for Happ, Clash/Mihomo and Incy
 
+**语言 / Language:** [English](EN-config-routing-profiles) · [简体中文](ZH-config-routing-profiles) · [Русский](RU-config-routing-profiles)
+
+
 The panel can hand clients a ready routing profile: which sites and IPs go
 direct, which go through the proxy and which are blocked. The profile format
 depends on the app:

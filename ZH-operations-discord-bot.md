@@ -1,5 +1,8 @@
 # Discord 机器人
 
+**语言 / Language:** [简体中文](ZH-operations-discord-bot) · [English](EN-operations-discord-bot) · [Русский](RU-operations-discord-bot) · [فارسی](FA-operations-discord-bot)
+
+
 Huzf 提供了完整的 Discord 集成支持：通过事件总线（`EventBus`）实时推送事件告警、通过定时任务发送包含数据库备份的服务器状态报告，以及通过 Discord Gateway 执行交互式管理命令。
 
 > **Note:**

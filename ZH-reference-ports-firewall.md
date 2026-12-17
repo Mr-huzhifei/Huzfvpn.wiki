@@ -1,5 +1,8 @@
 # 端口与防火墙
 
+**语言 / Language:** [简体中文](ZH-reference-ports-firewall) · [English](EN-reference-ports-firewall) · [Русский](RU-reference-ports-firewall) · [فارسی](FA-reference-ports-firewall)
+
+
 只开放你实际会用到的端口。下面列出了常用端口，并提供了一个用于生成
 `ufw` 和 `nftables` 规则的生成器。
 

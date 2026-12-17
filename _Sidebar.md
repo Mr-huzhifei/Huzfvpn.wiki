@@ -54,9 +54,9 @@
 - [环境变量](ZH-reference-env-vars) · [Environment variables](EN-reference-env-vars)
 - [端口与防火墙](ZH-reference-ports-firewall) · [Ports & firewall](EN-reference-ports-firewall)
 
-## 🔌 API 文档 / API reference (English)
+## 🔌 API 文档 / API reference
 
-- [API 总览](EN-API-Overview)
+- [中文 API 导读](ZH-API-Overview) · [English overview](EN-API-Overview)
 - [认证与令牌](EN-API-authentication) · [API tokens](EN-API-api-tokens)
 - [客户端](EN-API-clients) · [入站](EN-API-inbounds)
 - [节点](EN-API-nodes) · [主机](EN-API-hosts)

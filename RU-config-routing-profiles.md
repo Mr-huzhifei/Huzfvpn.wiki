@@ -1,5 +1,8 @@
 # Маршрутизация для Happ, Clash/Mihomo и Incy
 
+**语言 / Language:** [Русский](RU-config-routing-profiles) · [简体中文](ZH-config-routing-profiles) · [English](EN-config-routing-profiles)
+
+
 Панель умеет отдавать клиентам готовый профиль маршрутизации: какие сайты и
 IP идут напрямую, какие через прокси, а какие блокируются. Формат профиля
 зависит от приложения:

@@ -1,5 +1,8 @@
 # Panel Settings
 
+**语言 / Language:** [English](EN-config-panel) · [简体中文](ZH-config-panel) · [Русский](RU-config-panel) · [فارسی](FA-config-panel)
+
+
 **Panel Settings** controls how the panel itself is served and secured (separate
 from your inbounds and clients). Settings are stored as key/value pairs; the
 defaults below come straight from the panel source. Secrets (tokens, passwords)

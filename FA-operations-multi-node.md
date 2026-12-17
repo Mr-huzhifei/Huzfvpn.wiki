@@ -1,5 +1,8 @@
 # چندنودی و میزبان‌های مدیریت‌شده
 
+**语言 / Language:** [فارسی](FA-operations-multi-node) · [简体中文](ZH-operations-multi-node) · [English](EN-operations-multi-node) · [Русский](RU-operations-multi-node)
+
+
 3x-ui می‌تواند **چندین سرور** را از یک پنل مستر واحد مدیریت کند و با **میزبان‌های مدیریت‌شده** نحوهٔ معرفی هر inbound در اشتراک‌ها را بازنویسی کند.
 
 ## نودها

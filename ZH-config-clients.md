@@ -1,5 +1,8 @@
 # 客户端
 
+**语言 / Language:** [简体中文](ZH-config-clients) · [English](EN-config-clients) · [Русский](RU-config-clients) · [فارسی](FA-config-clients)
+
+
 **客户端**是由唯一的**电子邮箱**标识的单个用户。在当前版本的
 面板中，客户端是一等记录，可以同时关联到**多个入站**，并对每个客户端单独进行流量统计。
 

@@ -1,5 +1,8 @@
 # 更新与卸载
 
+**语言 / Language:** [简体中文](ZH-guide-update-uninstall) · [English](EN-guide-update-uninstall) · [Русский](RU-guide-update-uninstall) · [فارسی](FA-guide-update-uninstall)
+
+
 脚本安装完成后，`huzf` 命令就是你的控制中心。不带参数运行它会进入交互式菜单，
 或传入一个子命令来执行单次操作。
 

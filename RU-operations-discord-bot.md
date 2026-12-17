@@ -1,5 +1,8 @@
 # Discord-бот
 
+**语言 / Language:** [Русский](RU-operations-discord-bot) · [简体中文](ZH-operations-discord-bot) · [English](EN-operations-discord-bot) · [فارسی](FA-operations-discord-bot)
+
+
 3x-ui предоставляет полную интеграцию с Discord: мгновенные уведомления о событиях через шину событий панели (`EventBus`), периодические отчёты о состоянии сервера с резервным копированием базы данных, а также интерактивные команды через Discord Gateway.
 
 > **Note:**

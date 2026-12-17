@@ -1,5 +1,8 @@
 # Устранение неполадок
 
+**语言 / Language:** [Русский](RU-help-troubleshooting) · [简体中文](ZH-help-troubleshooting) · [English](EN-help-troubleshooting) · [فارسی](FA-help-troubleshooting)
+
+
 Чек-лист по самым распространённым проблемам. Если сомневаетесь, повысьте уровень
 логирования (`XUI_LOG_LEVEL=debug`) и проверьте логи панели и Xray.
 

@@ -1,5 +1,8 @@
 # Multi-node & Managed Hosts
 
+**语言 / Language:** [English](EN-operations-multi-node) · [简体中文](ZH-operations-multi-node) · [Русский](RU-operations-multi-node) · [فارسی](FA-operations-multi-node)
+
+
 3x-ui can manage **multiple servers** from a single master panel, and override
 how each inbound is advertised in subscriptions with **managed hosts**.
 

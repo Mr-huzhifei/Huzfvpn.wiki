@@ -1,5 +1,8 @@
 # Share Links
 
+**语言 / Language:** [English](EN-config-share-links) · [简体中文](ZH-config-share-links) · [Русский](RU-config-share-links) · [فارسی](FA-config-share-links)
+
+
 3x-ui generates a **share link** (and QR code) for each client. Client apps such
 as v2rayNG, Hiddify, and Mihomo import these links to configure themselves.
 

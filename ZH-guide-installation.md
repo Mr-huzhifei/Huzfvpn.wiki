@@ -1,5 +1,8 @@
 # 安装
 
+**语言 / Language:** [简体中文](ZH-guide-installation) · [English](EN-guide-installation) · [Русский](RU-guide-installation) · [فارسی](FA-guide-installation)
+
+
 Huzf 可运行在多种 Linux 发行版上——Ubuntu、Debian、Armbian、
 Fedora、CentOS、RHEL、AlmaLinux、Rocky Linux、Oracle Linux、Amazon Linux、
 Virtuozzo、Arch、Manjaro、openSUSE（Tumbleweed/Leap）、Alpine——以及 Windows，

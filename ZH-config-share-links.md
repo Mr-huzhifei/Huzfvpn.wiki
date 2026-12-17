@@ -1,5 +1,8 @@
 # 分享链接
 
+**语言 / Language:** [简体中文](ZH-config-share-links) · [English](EN-config-share-links) · [Русский](RU-config-share-links) · [فارسی](FA-config-share-links)
+
+
 Huzf 会为每个客户端生成一个**分享链接**（以及二维码）。v2rayNG、Hiddify、Mihomo
 等客户端应用通过导入这些链接来完成自身配置。
 

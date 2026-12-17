@@ -1,5 +1,8 @@
 # MASQUE
 
+**语言 / Language:** [简体中文](ZH-config-masque) · [English](EN-config-masque) · [Русский](RU-config-masque) · [فارسی](FA-config-masque)
+
+
 **MASQUE** 使用 CONNECT-IP 方法通过 HTTP/3（或 HTTP/2）承载 IP 数据包，客户端因此获得一条看起来与普通
 HTTPS 流量无异的完整三层隧道。xray-core 原生支持它；Huzf 将其作为入站协议、出站协议以及二者共用的 `masque`
 传输方式提供。

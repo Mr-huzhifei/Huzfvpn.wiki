@@ -1,5 +1,8 @@
 # Clients
 
+**语言 / Language:** [English](EN-config-clients) · [简体中文](ZH-config-clients) · [Русский](RU-config-clients) · [فارسی](FA-config-clients)
+
+
 A **client** is a single user, identified by a unique **email**. In the current
 panel, clients are first-class records that can be attached to **multiple
 inbounds** at once, with per-client traffic accounting.

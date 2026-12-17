@@ -1,5 +1,8 @@
 # Inbounds & Protocols
 
+**语言 / Language:** [English](EN-config-inbounds) · [简体中文](ZH-config-inbounds) · [Русский](RU-config-inbounds) · [فارسی](FA-config-inbounds)
+
+
 An **inbound** is a listener that accepts client connections on a port using a
 particular protocol and transport. Most of your day-to-day work is creating and
 managing inbounds and the clients inside them.

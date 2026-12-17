@@ -1,5 +1,8 @@
 # 安全加固
 
+**语言 / Language:** [简体中文](ZH-operations-security) · [English](EN-operations-security) · [Русский](RU-operations-security) · [فارسی](FA-operations-security)
+
+
 代理面板是高价值目标。几层加固措施就能带来很大改善。
 
 ## 面板加固

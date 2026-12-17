@@ -1,5 +1,8 @@
 # SSL 证书
 
+**语言 / Language:** [简体中文](ZH-config-ssl-certificates) · [English](EN-config-ssl-certificates) · [Русский](RU-config-ssl-certificates) · [فارسی](FA-config-ssl-certificates)
+
+
 TLS 证书让你能够通过 HTTPS 提供**面板**服务（这样你的登录和 API
 流量都会被加密），并在**入站**上终止 TLS（VLESS-TLS、Trojan、
 Shadowsocks-TLS 等等）。获取证书有三种方式：

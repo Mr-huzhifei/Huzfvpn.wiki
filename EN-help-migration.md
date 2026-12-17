@@ -1,5 +1,8 @@
 # Migration
 
+**语言 / Language:** [English](EN-help-migration) · [简体中文](ZH-help-migration) · [Русский](RU-help-migration) · [فارسی](FA-help-migration)
+
+
 ## Between servers
 
 Moving to a new server is a database move:

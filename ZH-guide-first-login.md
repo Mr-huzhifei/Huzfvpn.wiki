@@ -1,5 +1,8 @@
 # 首次登录
 
+**语言 / Language:** [简体中文](ZH-guide-first-login) · [English](EN-guide-first-login) · [Русский](RU-guide-first-login) · [فارسی](FA-guide-first-login)
+
+
 安装完成后，你的第一项任务就是登录并**保护好面板**，然后再对外暴露其他任何内容。
 
 ## 进入面板

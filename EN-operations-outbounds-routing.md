@@ -1,5 +1,8 @@
 # Outbounds & Routing
 
+**语言 / Language:** [English](EN-operations-outbounds-routing) · [简体中文](ZH-operations-outbounds-routing) · [Русский](RU-operations-outbounds-routing) · [فارسی](FA-operations-outbounds-routing)
+
+
 Inbounds accept clients; **outbounds** decide where their traffic goes next.
 3x-ui can route traffic through Cloudflare WARP, NordVPN, Private Internet Access
 (WireGuard), or arbitrary outbound pools imported from a subscription,

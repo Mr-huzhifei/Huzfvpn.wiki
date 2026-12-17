@@ -1,5 +1,8 @@
 # SSL-сертификаты
 
+**语言 / Language:** [Русский](RU-config-ssl-certificates) · [简体中文](ZH-config-ssl-certificates) · [English](EN-config-ssl-certificates) · [فارسی](FA-config-ssl-certificates)
+
+
 TLS-сертификат позволяет обслуживать **панель** по HTTPS (чтобы трафик входа и API
 был зашифрован) и терминировать TLS на **входящих подключениях** (VLESS-TLS, Trojan,
 Shadowsocks-TLS и им подобных). Получить его можно тремя способами:

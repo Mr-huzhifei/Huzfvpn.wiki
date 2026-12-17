@@ -1,5 +1,8 @@
 # Ports & Firewall
 
+**语言 / Language:** [English](EN-reference-ports-firewall) · [简体中文](ZH-reference-ports-firewall) · [Русский](RU-reference-ports-firewall) · [فارسی](FA-reference-ports-firewall)
+
+
 Open only the ports you actually use. Below are the common ones and a generator
 for `ufw` and `nftables` rules.
 

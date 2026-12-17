@@ -1,5 +1,8 @@
 # 常见问题
 
+**语言 / Language:** [简体中文](ZH-help-faq) · [English](EN-help-faq) · [Русский](RU-help-faq) · [فارسی](FA-help-faq)
+
+
 ## Huzf 是免费且开源的吗？
 
 是的。Huzf 以 GPL-3.0 许可证发布。源码、版本和开发进度都可以在

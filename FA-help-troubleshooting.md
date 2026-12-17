@@ -1,5 +1,8 @@
 # عیب‌یابی
 
+**语言 / Language:** [فارسی](FA-help-troubleshooting) · [简体中文](ZH-help-troubleshooting) · [English](EN-help-troubleshooting) · [Русский](RU-help-troubleshooting)
+
+
 فهرستی برای رسیدگی به رایج‌ترین مشکلات. هرگاه مطمئن نبودید، سطح لاگ را بالا ببرید
 (`XUI_LOG_LEVEL=debug`) و لاگ‌های پنل و Xray را بررسی کنید.
 

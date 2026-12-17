@@ -1,5 +1,8 @@
 # REALITY
 
+**语言 / Language:** [فارسی](FA-config-reality) · [简体中文](ZH-config-reality) · [English](EN-config-reality) · [Русский](RU-config-reality)
+
+
 **REALITY** یک لایه‌ی امنیتی انتقال در Xray است که پروکسی شما را به‌شکل ترافیک
 عادی به یک وب‌سایت واقعی و پرطرفدار جلوه می‌دهد. برخلاف TLS کلاسیک، سرور شما به
 **هیچ گواهی اختصاصی** نیاز ندارد — دست‌دهی (handshake) TLS سایت مقصد (`dest`) را

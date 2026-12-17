@@ -1,5 +1,8 @@
 # ربات Telegram
 
+**语言 / Language:** [فارسی](FA-operations-telegram-bot) · [简体中文](ZH-operations-telegram-bot) · [English](EN-operations-telegram-bot) · [Русский](RU-operations-telegram-bot)
+
+
 3x-ui می‌تواند یک ربات Telegram را برای پایش، هشدار، پشتیبان‌گیری و مدیریت از راه دور
 به کار گیرد. ادمین‌ها کنترل کامل دارند؛ کاربران عادی (که با Telegram ID پیوند خورده‌اند)
 می‌توانند مصرف خودشان را بررسی کنند و لینک‌ها و راهنمای نصب را بگیرند.

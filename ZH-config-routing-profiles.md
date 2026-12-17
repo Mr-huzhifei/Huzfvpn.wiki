@@ -1,5 +1,8 @@
 # Happ、Clash/Mihomo 与 Incy 的路由
 
+**语言 / Language:** [简体中文](ZH-config-routing-profiles) · [English](EN-config-routing-profiles) · [Русский](RU-config-routing-profiles)
+
+
 面板可以交给客户端一份现成的路由配置：哪些站点和 IP 直连，哪些走代理，
 哪些被屏蔽。配置格式取决于所使用的应用：
 

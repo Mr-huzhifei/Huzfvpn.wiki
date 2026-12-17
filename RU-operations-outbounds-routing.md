@@ -1,5 +1,8 @@
 # Исходящие соединения и маршрутизация
 
+**语言 / Language:** [Русский](RU-operations-outbounds-routing) · [简体中文](ZH-operations-outbounds-routing) · [English](EN-operations-outbounds-routing) · [فارسی](FA-operations-outbounds-routing)
+
+
 Inbound-соединения принимают клиентов; **outbound-соединения** определяют, куда
 дальше пойдёт их трафик. 3x-ui может направлять трафик через Cloudflare WARP,
 NordVPN, Private Internet Access (WireGuard) или произвольные пулы

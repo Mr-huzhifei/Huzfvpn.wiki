@@ -1,5 +1,8 @@
 # Переменные окружения
 
+**语言 / Language:** [Русский](RU-reference-env-vars) · [简体中文](ZH-reference-env-vars) · [English](EN-reference-env-vars) · [فارسی](FA-reference-env-vars)
+
+
 3x-ui читает свою конфигурацию во время выполнения из переменных окружения
 `XUI_*`. При установке через скрипт инсталлятор записывает их в файл окружения
 службы (`/etc/default/x-ui`, либо `/etc/conf.d/x-ui` / `/etc/sysconfig/x-ui` в

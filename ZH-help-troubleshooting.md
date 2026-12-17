@@ -1,5 +1,8 @@
 # 故障排查
 
+**语言 / Language:** [简体中文](ZH-help-troubleshooting) · [English](EN-help-troubleshooting) · [Русский](RU-help-troubleshooting) · [فارسی](FA-help-troubleshooting)
+
+
 最常见问题的排查清单。如有疑问，请调高日志级别
 （`XUI_LOG_LEVEL=debug`），并检查面板和 Xray 日志。
 

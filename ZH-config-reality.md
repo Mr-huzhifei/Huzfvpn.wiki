@@ -1,5 +1,8 @@
 # REALITY
 
+**语言 / Language:** [简体中文](ZH-config-reality) · [English](EN-config-reality) · [Русский](RU-config-reality) · [فارسی](FA-config-reality)
+
+
 **REALITY** 是 Xray 的一种传输安全机制，它将你的代理流量伪装成发往某个真实、热门网站的普通流量。
 与传统 TLS 不同，你的服务器**无需拥有自己的证书**——它会借用目标站点（`dest`）的 TLS 握手。
 再结合 **XTLS-Vision** 流控，它既快速又能抵抗深度包检测（DPI）。

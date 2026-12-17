@@ -1,5 +1,8 @@
 # Несколько узлов и управляемые хосты
 
+**语言 / Language:** [Русский](RU-operations-multi-node) · [简体中文](ZH-operations-multi-node) · [English](EN-operations-multi-node) · [فارسی](FA-operations-multi-node)
+
+
 3x-ui может управлять **несколькими серверами** из одной главной панели и
 переопределять то, как каждое inbound-соединение объявляется в подписках, с
 помощью **управляемых хостов**.

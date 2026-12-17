@@ -1,5 +1,8 @@
 # 反向代理
 
+**语言 / Language:** [简体中文](ZH-operations-reverse-proxy) · [English](EN-operations-reverse-proxy) · [Русский](RU-operations-reverse-proxy) · [فارسی](FA-operations-reverse-proxy)
+
+
 反向代理让你能够在一个简洁的域名上提供面板和订阅服务，并自动启用 HTTPS，同时将真实端口隐藏在 80/443 端口之后。更希望让面板直接终结 TLS？可以改用
 [`huzf` SSL 菜单](ZH-config-ssl-certificates)来获取证书。
 

@@ -1,5 +1,8 @@
 # AmneziaWG
 
+**语言 / Language:** [简体中文](ZH-config-amneziawg) · [English](EN-config-amneziawg)
+
+
 **AmneziaWG** 是一个 WireGuard 的分支，它加入了流量混淆（垃圾数据包、随机化填充，
 以及重写的协议魔数值），使隧道在深度包检测面前不再像 WireGuard。在纯 WireGuard
 被封锁、但一个具有不同指纹的 WireGuard 形态隧道可以穿透的地方，它很受欢迎。

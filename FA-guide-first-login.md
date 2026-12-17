@@ -1,5 +1,8 @@
 # نخستین ورود
 
+**语言 / Language:** [فارسی](FA-guide-first-login) · [简体中文](ZH-guide-first-login) · [English](EN-guide-first-login) · [Русский](RU-guide-first-login)
+
+
 پس از نصب، نخستین کار شما این است که وارد پنل شوید و **آن را ایمن کنید**، پیش از
 آنکه چیز دیگری را در معرض دسترس قرار دهید.
 

@@ -1,5 +1,8 @@
 # TUIC
 
+**语言 / Language:** [English](EN-config-tuic) · [简体中文](ZH-config-tuic) · [Русский](RU-config-tuic)
+
+
 **TUIC** (v5) is a proxy protocol built directly on top of the **QUIC** (HTTP/3) transport
 layer. It uses 0-RTT handshakes, connection multiplexing without head-of-line blocking,
 and custom congestion control algorithms to maintain stable connections over lossy or

@@ -1,5 +1,8 @@
 # Discord Bot
 
+**语言 / Language:** [English](EN-operations-discord-bot) · [简体中文](ZH-operations-discord-bot) · [Русский](RU-operations-discord-bot) · [فارسی](FA-operations-discord-bot)
+
+
 3x-ui provides comprehensive Discord integration: real-time event notifications via the event bus (`EventBus`), periodic scheduled health reports with database backups, and interactive commands via the Discord Gateway.
 
 > **Note:**

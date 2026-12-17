@@ -1,5 +1,8 @@
 # متغیرهای محیطی
 
+**语言 / Language:** [فارسی](FA-reference-env-vars) · [简体中文](ZH-reference-env-vars) · [English](EN-reference-env-vars) · [Русский](RU-reference-env-vars)
+
+
 ‏3x-ui پیکربندی زمان‌اجرای خود را از متغیرهای محیطی `XUI_*` می‌خواند. در نصب
 اسکریپتی، نصب‌کننده آن‌ها را در فایل محیطی سرویس می‌نویسد
 (`/etc/default/x-ui`، یا بسته به توزیع `/etc/conf.d/x-ui` / `/etc/sysconfig/x-ui`)؛

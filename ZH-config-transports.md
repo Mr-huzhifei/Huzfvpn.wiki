@@ -1,5 +1,8 @@
 # 传输方式与安全层
 
+**语言 / Language:** [简体中文](ZH-config-transports) · [English](EN-config-transports) · [Русский](RU-config-transports) · [فارسی](FA-config-transports)
+
+
 **传输方式**决定数据包在客户端与服务器之间如何承载，**安全**层决定它们如何被加密和伪装，
 而 **FinalMask** 可以对剩下的部分进行混淆。面板只提供有效的组合；本页列出每一种传输方式的
 设置项以及面板强制执行的规则。

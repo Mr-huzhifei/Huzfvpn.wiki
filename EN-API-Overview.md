@@ -1,5 +1,8 @@
 # Huzf Panel API
 
+**语言 / Language:** [English](EN-API-Overview) · [简体中文](ZH-API-Overview)
+
+
 The REST API is rooted at `/panel/api`. Authenticate with a panel session or a scoped Bearer API token. The generated endpoint pages below are derived from the checked-in OpenAPI schema.
 
 - [API Tokens](EN-API-api-tokens)

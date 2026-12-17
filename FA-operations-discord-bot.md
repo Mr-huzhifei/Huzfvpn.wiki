@@ -1,5 +1,8 @@
 # ربات Discord
 
+**语言 / Language:** [فارسی](FA-operations-discord-bot) · [简体中文](ZH-operations-discord-bot) · [English](EN-operations-discord-bot) · [Русский](RU-operations-discord-bot)
+
+
 3x-ui یکپارچگی کاملی با Discord فراهم می‌کند: ارسال هشدارهای بی‌درنگ از طریق گذرگاه رویدادها (`EventBus`)، گزارش‌های دوره‌ای وضعیت سرور به‌همراه فایل پشتیبان پایگاه‌داده، و پردازش فرمان‌های تعاملی از طریق Discord Gateway.
 
 > **Note:**

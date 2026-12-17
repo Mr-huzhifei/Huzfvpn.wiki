@@ -1,5 +1,8 @@
 # Миграция
 
+**语言 / Language:** [Русский](RU-help-migration) · [简体中文](ZH-help-migration) · [English](EN-help-migration) · [فارسی](FA-help-migration)
+
+
 ## Между серверами
 
 Переезд на новый сервер сводится к переносу базы данных:

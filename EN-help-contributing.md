@@ -1,5 +1,8 @@
 # Contributing
 
+**语言 / Language:** [English](EN-help-contributing) · [简体中文](ZH-help-contributing) · [Русский](RU-help-contributing) · [فارسی](FA-help-contributing)
+
+
 Contributions to the Huzf panel and its documentation are welcome. The source
 code, release history, issues, and pull requests are in the
 [Huzf GitHub repository](https://github.com/Mr-huzhifei/Huzfvpn).

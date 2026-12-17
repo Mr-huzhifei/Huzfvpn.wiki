@@ -1,5 +1,8 @@
 # 多节点与受管主机
 
+**语言 / Language:** [简体中文](ZH-operations-multi-node) · [English](EN-operations-multi-node) · [Русский](RU-operations-multi-node) · [فارسی](FA-operations-multi-node)
+
+
 Huzf 可以从单个主控面板管理**多台服务器**，并借助**受管主机**覆盖每个入站在订阅中的通告方式。
 
 ## 节点

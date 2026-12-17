@@ -1,5 +1,8 @@
 # WeChat Notifications
 
+**语言 / Language:** [English](EN-operations-wechat-notifications) · [简体中文](ZH-operations-wechat-notifications)
+
+
 WeChat is an independent, optional text-notification channel. It supports event alerts and scheduled status reports, with its own language, event selection, and CPU/memory thresholds. Existing notification channels retain their settings. WeChat notifications are disabled by default.
 
 WeCom mode sends to an enterprise group robot. Personal WeChat requires a separately deployed bridge that implements the custom gateway protocol and has its own working WeChat connection. The panel does not include that bridge or provide a direct personal WeChat bot login.

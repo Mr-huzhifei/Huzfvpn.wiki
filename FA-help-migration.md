@@ -1,5 +1,8 @@
 # مهاجرت
 
+**语言 / Language:** [فارسی](FA-help-migration) · [简体中文](ZH-help-migration) · [English](EN-help-migration) · [Русский](RU-help-migration)
+
+
 ## بین سرورها
 
 انتقال به سرور جدید در واقع یک جابه‌جایی پایگاه‌داده است:

@@ -1,5 +1,8 @@
 # Установка
 
+**语言 / Language:** [Русский](RU-guide-installation) · [简体中文](ZH-guide-installation) · [English](EN-guide-installation) · [فارسی](FA-guide-installation)
+
+
 Huzf работает в популярных дистрибутивах Linux и Windows. Поддерживаемые архитектуры: `amd64`, `386`, `arm64`, `armv7`, `armv6`, `armv5` и `s390x`.
 
 > **Warning:**

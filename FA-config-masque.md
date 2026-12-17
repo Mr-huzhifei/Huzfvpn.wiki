@@ -1,5 +1,8 @@
 # MASQUE
 
+**语言 / Language:** [فارسی](FA-config-masque) · [简体中文](ZH-config-masque) · [English](EN-config-masque) · [Русский](RU-config-masque)
+
+
 **MASQUE** بسته‌های IP را با روش CONNECT-IP روی HTTP/3 (یا HTTP/2) حمل می‌کند، بنابراین
 کلاینت یک تونل کامل لایهٔ ۳ می‌گیرد که شبیه ترافیک معمولی HTTPS است. xray-core آن را به‌صورت
 بومی ارائه می‌کند؛ 3x-ui آن را به‌عنوان پروتکل inbound، پروتکل outbound و transport متناظر

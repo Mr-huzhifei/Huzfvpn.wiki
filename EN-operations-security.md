@@ -1,5 +1,8 @@
 # Security
 
+**语言 / Language:** [English](EN-operations-security) · [简体中文](ZH-operations-security) · [Русский](RU-operations-security) · [فارسی](FA-operations-security)
+
+
 A proxy panel is a high-value target. A few layers of hardening go a long way.
 
 ## Panel hardening

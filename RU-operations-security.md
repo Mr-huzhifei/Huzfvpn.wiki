@@ -1,5 +1,8 @@
 # Безопасность
 
+**语言 / Language:** [Русский](RU-operations-security) · [简体中文](ZH-operations-security) · [English](EN-operations-security) · [فارسی](FA-operations-security)
+
+
 Прокси-панель — ценная цель для атак. Несколько уровней защиты дают большой эффект.
 
 ## Усиление защиты панели

@@ -1,5 +1,8 @@
 # AmneziaWG
 
+**语言 / Language:** [English](EN-config-amneziawg) · [简体中文](ZH-config-amneziawg)
+
+
 **AmneziaWG** is a WireGuard fork that adds traffic obfuscation (junk packets,
 randomized padding, and rewritten protocol magic values) so the tunnel doesn't
 look like WireGuard to deep-packet inspection. It's a popular choice where

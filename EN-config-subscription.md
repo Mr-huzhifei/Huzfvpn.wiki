@@ -1,5 +1,8 @@
 # Subscription
 
+**语言 / Language:** [English](EN-config-subscription) · [简体中文](ZH-config-subscription) · [Русский](RU-config-subscription) · [فارسی](FA-config-subscription)
+
+
 A **subscription** is a single URL that returns all of a client's
 configurations. Client apps refresh it periodically, so when you change an
 inbound, clients pick up the change automatically. The subscription server runs

@@ -1,5 +1,8 @@
 # 订阅
 
+**语言 / Language:** [简体中文](ZH-config-subscription) · [English](EN-config-subscription) · [Русский](RU-config-subscription) · [فارسی](FA-config-subscription)
+
+
 **订阅**是一个返回客户端全部配置的单一 URL。客户端应用会定期刷新它，因此当你修改某个入站时，客户端会自动获取这些变更。订阅服务器作为一个**独立于**面板的服务器运行。
 
 ## 启用与配置

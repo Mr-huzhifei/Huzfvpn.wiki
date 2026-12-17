@@ -1,5 +1,8 @@
 # System monitoring
 
+**语言 / Language:** [English](EN-operations-system-monitoring) · [简体中文](ZH-operations-system-monitoring) · [فارسی](FA-operations-system-monitoring)
+
+
 The overview page combines a current server snapshot with short time-series charts. It shows CPU, memory, swap, storage, network throughput, and open TCP/UDP connections. Open **System history** for additional metrics such as packets, disk I/O, load averages, and Xray online clients.
 
 ## Choose a chart window

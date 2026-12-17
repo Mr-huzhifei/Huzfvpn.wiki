@@ -1,5 +1,8 @@
 # خروجی‌ها و مسیریابی
 
+**语言 / Language:** [فارسی](FA-operations-outbounds-routing) · [简体中文](ZH-operations-outbounds-routing) · [English](EN-operations-outbounds-routing) · [Русский](RU-operations-outbounds-routing)
+
+
 ورودی‌ها کلاینت‌ها را می‌پذیرند؛ **خروجی‌ها** تعیین می‌کنند ترافیک آن‌ها در ادامه به کجا برود.
 3x-ui می‌تواند ترافیک را از طریق Cloudflare WARP، NordVPN، Private Internet Access
 (خروجی WireGuard) یا مجموعه‌های خروجی دلخواه

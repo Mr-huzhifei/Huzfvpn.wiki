@@ -1,5 +1,8 @@
 # 数据库
 
+**语言 / Language:** [简体中文](ZH-reference-database) · [English](EN-reference-database) · [Русский](RU-reference-database) · [فارسی](FA-reference-database)
+
+
 Huzf 将所有内容——入站、客户端、设置——都存储在数据库中。你在安装时
 选择后端；两者都是一等支持。
 

@@ -1,5 +1,8 @@
 # Transports & Security
 
+**语言 / Language:** [English](EN-config-transports) · [简体中文](ZH-config-transports) · [Русский](RU-config-transports) · [فارسی](FA-config-transports)
+
+
 A **transport** decides how packets are carried between client and server, a
 **security** layer decides how they're encrypted and disguised, and **FinalMask**
 can obfuscate what's left. The panel only offers valid combinations; this page

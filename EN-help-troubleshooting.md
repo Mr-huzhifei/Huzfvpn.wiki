@@ -1,5 +1,8 @@
 # Troubleshooting
 
+**语言 / Language:** [English](EN-help-troubleshooting) · [简体中文](ZH-help-troubleshooting) · [Русский](RU-help-troubleshooting) · [فارسی](FA-help-troubleshooting)
+
+
 Start with the checks below. For more detail, set `HUZF_LOG_LEVEL=debug` and
 review the Huzf and Xray logs.
 

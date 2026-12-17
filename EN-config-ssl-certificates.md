@@ -1,5 +1,8 @@
 # SSL Certificates
 
+**语言 / Language:** [English](EN-config-ssl-certificates) · [简体中文](ZH-config-ssl-certificates) · [Русский](RU-config-ssl-certificates) · [فارسی](FA-config-ssl-certificates)
+
+
 A TLS certificate lets you serve the **panel** over HTTPS (so your login and API
 traffic are encrypted) and terminate TLS on **inbounds** (VLESS-TLS, Trojan,
 Shadowsocks-TLS, and friends). There are three ways to obtain one:

@@ -1,5 +1,8 @@
 # MASQUE
 
+**语言 / Language:** [Русский](RU-config-masque) · [简体中文](ZH-config-masque) · [English](EN-config-masque) · [فارسی](FA-config-masque)
+
+
 **MASQUE** передаёт IP-пакеты поверх HTTP/3 (или HTTP/2) методом CONNECT-IP, поэтому клиент
 получает полноценный туннель третьего уровня, похожий на обычный HTTPS-трафик. xray-core
 поддерживает его нативно; 3x-ui предлагает его как протокол инбаунда, протокол аутбаунда и

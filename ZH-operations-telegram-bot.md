@@ -1,5 +1,8 @@
 # Telegram 机器人
 
+**语言 / Language:** [简体中文](ZH-operations-telegram-bot) · [English](EN-operations-telegram-bot) · [Русский](RU-operations-telegram-bot) · [فارسی](FA-operations-telegram-bot)
+
+
 Huzf 可以驱动一个 Telegram 机器人，用于监控、告警、备份和远程管理。
 管理员拥有完全的控制权；普通用户（通过 Telegram ID 关联）则可以
 查询自己的用量，获取链接和使用指南。

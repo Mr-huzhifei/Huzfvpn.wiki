@@ -1,5 +1,8 @@
 # به‌روزرسانی و حذف
 
+**语言 / Language:** [فارسی](FA-guide-update-uninstall) · [简体中文](ZH-guide-update-uninstall) · [English](EN-guide-update-uninstall) · [Русский](RU-guide-update-uninstall)
+
+
 پس از نصب با اسکریپت، دستور `x-ui` مرکز کنترل شماست. آن را بدون هیچ آرگومانی اجرا
 کنید تا منوی تعاملی باز شود، یا یک زیردستور به آن بدهید تا یک عملیات تک‌مرحله‌ای انجام شود.
 

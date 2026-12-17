@@ -1,5 +1,8 @@
 # 参与贡献
 
+**语言 / Language:** [简体中文](ZH-help-contributing) · [English](EN-help-contributing) · [Русский](RU-help-contributing) · [فارسی](FA-help-contributing)
+
+
 欢迎为 Huzf 面板和文档贡献代码、问题报告或翻译。
 
 ## 支持项目

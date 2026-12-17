@@ -1,5 +1,8 @@
 # 微信通知
 
+**语言 / Language:** [简体中文](ZH-operations-wechat-notifications) · [English](EN-operations-wechat-notifications)
+
+
 微信是独立、默认关闭的文字通知通道，可与 Telegram、Discord、邮件同时使用。它有自己的语言、事件选择、CPU 和内存阈值，以及独立的定时报告计划。
 
 企业微信模式向企业微信群机器人发送消息。个人微信需要另外部署兼容下文协议的桥接服务，并由该服务维护可用的微信连接。面板不包含这个桥接服务，也不提供直接登录个人微信机器人的入口。

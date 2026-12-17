@@ -1,5 +1,8 @@
 # 入站与协议
 
+**语言 / Language:** [简体中文](ZH-config-inbounds) · [English](EN-config-inbounds) · [Русский](RU-config-inbounds) · [فارسی](FA-config-inbounds)
+
+
 **入站**（inbound）是一个监听器，它使用特定的协议和传输方式在某个端口上接受客户端连接。
 你的日常工作大多是创建和管理入站，以及其中的客户端。
 

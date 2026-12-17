@@ -1,5 +1,8 @@
 # پایگاه داده
 
+**语言 / Language:** [فارسی](FA-reference-database) · [简体中文](ZH-reference-database) · [English](EN-reference-database) · [Русский](RU-reference-database)
+
+
 3x-ui همه چیز را — inboundها، کلاینت‌ها و تنظیمات — در یک پایگاه داده ذخیره می‌کند.
 بک‌اند را هنگام نصب انتخاب می‌کنید؛ هر دو کاملاً پشتیبانی می‌شوند.
 

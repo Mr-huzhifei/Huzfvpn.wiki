@@ -35,7 +35,7 @@ flowchart LR
 
 | 入门与部署 | 配置与连接 | 运维与排障 | 参考资料 |
 |:--|:--|:--|:--|
-| [认识 Huzf](ZH-guide)<br>[安装](ZH-guide-installation)<br>[更新与卸载](ZH-guide-update-uninstall) | [入站](ZH-config-inbounds)<br>[客户端](ZH-config-clients)<br>[分享链接](ZH-config-share-links)<br>[REALITY](ZH-config-reality) | [多节点](ZH-operations-multi-node)<br>[备份与恢复](ZH-operations-backup-restore)<br>[安全](ZH-operations-security)<br>[故障排查](ZH-help-troubleshooting) | [环境变量](ZH-reference-env-vars)<br>[端口与防火墙](ZH-reference-ports-firewall)<br>[常见问题](ZH-help-faq)<br>[API 参考](EN-API-Overview) |
+| [认识 Huzf](ZH-guide)<br>[安装](ZH-guide-installation)<br>[更新与卸载](ZH-guide-update-uninstall) | [入站](ZH-config-inbounds)<br>[客户端](ZH-config-clients)<br>[分享链接](ZH-config-share-links)<br>[REALITY](ZH-config-reality) | [多节点](ZH-operations-multi-node)<br>[备份与恢复](ZH-operations-backup-restore)<br>[安全](ZH-operations-security)<br>[故障排查](ZH-help-troubleshooting) | [环境变量](ZH-reference-env-vars)<br>[端口与防火墙](ZH-reference-ports-firewall)<br>[常见问题](ZH-help-faq)<br>[API 参考](ZH-API-Overview) |
 
 > **安全提醒**：配置工具在浏览器本地生成内容。分享链接和订阅地址可能包含凭据，不要公开粘贴到 issue、截图或第三方网站。
 

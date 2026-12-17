@@ -1,5 +1,8 @@
 # База данных
 
+**语言 / Language:** [Русский](RU-reference-database) · [简体中文](ZH-reference-database) · [English](EN-reference-database) · [فارسی](FA-reference-database)
+
+
 3x-ui хранит всё — входящие подключения, клиентов, настройки — в базе данных.
 Бэкенд выбирается во время установки; оба являются полноценными.
 

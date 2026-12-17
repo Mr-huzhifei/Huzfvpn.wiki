@@ -1,5 +1,8 @@
 # لینک‌های اشتراک‌گذاری
 
+**语言 / Language:** [فارسی](FA-config-share-links) · [简体中文](ZH-config-share-links) · [English](EN-config-share-links) · [Русский](RU-config-share-links)
+
+
 3x-ui برای هر کلاینت یک **لینک اشتراک‌گذاری** (و کد QR) تولید می‌کند. برنامه‌های کلاینت
 مانند v2rayNG، Hiddify و Mihomo این لینک‌ها را برای پیکربندی خودشان وارد می‌کنند.
 

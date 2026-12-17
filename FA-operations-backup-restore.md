@@ -1,5 +1,8 @@
 # پشتیبان‌گیری و بازیابی
 
+**语言 / Language:** [فارسی](FA-operations-backup-restore) · [简体中文](ZH-operations-backup-restore) · [English](EN-operations-backup-restore) · [Русский](RU-operations-backup-restore)
+
+
 تمام پیکربندی شما — ورودی‌ها، کلاینت‌ها و تنظیمات — در پایگاه‌داده‌ی پنل
 قرار دارد. مرتب از آن پشتیبان بگیرید تا بتوانید بازیابی یا مهاجرت کنید.
 

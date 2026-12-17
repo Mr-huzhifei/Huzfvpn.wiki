@@ -1,5 +1,8 @@
 # 迁移
 
+**语言 / Language:** [简体中文](ZH-help-migration) · [English](EN-help-migration) · [Русский](RU-help-migration) · [فارسی](FA-help-migration)
+
+
 ## 在服务器之间迁移
 
 迁移到新服务器本质上就是迁移数据库：

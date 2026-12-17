@@ -1,5 +1,8 @@
 # TUIC
 
+**语言 / Language:** [简体中文](ZH-config-tuic) · [English](EN-config-tuic) · [Русский](RU-config-tuic)
+
+
 **TUIC**（v5）是一个直接构建在 **QUIC**（HTTP/3）传输层之上的代理协议。它使用
 0-RTT 握手、无队头阻塞的连接多路复用，以及自定义拥塞控制算法，在高丢包或
 不稳定的网络上维持稳定连接。

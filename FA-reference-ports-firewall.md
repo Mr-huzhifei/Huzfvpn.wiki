@@ -1,5 +1,8 @@
 # پورت‌ها و فایروال
 
+**语言 / Language:** [فارسی](FA-reference-ports-firewall) · [简体中文](ZH-reference-ports-firewall) · [English](EN-reference-ports-firewall) · [Русский](RU-reference-ports-firewall)
+
+
 فقط پورت‌هایی را باز کنید که واقعاً استفاده می‌کنید. در ادامه پورت‌های رایج و یک
 سازنده برای قواعد `ufw` و `nftables` آمده است.
 

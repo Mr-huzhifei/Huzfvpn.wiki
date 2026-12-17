@@ -1,5 +1,8 @@
 # FAQ
 
+**语言 / Language:** [English](EN-help-faq) · [简体中文](ZH-help-faq) · [Русский](RU-help-faq) · [فارسی](FA-help-faq)
+
+
 ## Is Huzf free and open source?
 
 Yes. Huzf is released under the GPL-3.0 license. Find the source code, releases,

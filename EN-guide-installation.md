@@ -1,5 +1,8 @@
 # Installation
 
+**语言 / Language:** [English](EN-guide-installation) · [简体中文](ZH-guide-installation) · [Русский](RU-guide-installation) · [فارسی](FA-guide-installation)
+
+
 Huzf runs on many Linux distributions — including Ubuntu, Debian, Fedora, CentOS,
 RHEL, Arch, Alpine, and others — as well as Windows. Supported architectures
 include `amd64`, `386`, `arm64`, `armv7`, `armv6`, `armv5`, and `s390x`.

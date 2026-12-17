@@ -1,5 +1,8 @@
 # Порты и брандмауэр
 
+**语言 / Language:** [Русский](RU-reference-ports-firewall) · [简体中文](ZH-reference-ports-firewall) · [English](EN-reference-ports-firewall) · [فارسی](FA-reference-ports-firewall)
+
+
 Открывайте только те порты, которые действительно используете. Ниже приведены
 распространённые порты и генератор правил для `ufw` и `nftables`.
 

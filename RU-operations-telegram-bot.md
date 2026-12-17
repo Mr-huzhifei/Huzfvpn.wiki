@@ -1,5 +1,8 @@
 # Telegram-бот
 
+**语言 / Language:** [Русский](RU-operations-telegram-bot) · [简体中文](ZH-operations-telegram-bot) · [English](EN-operations-telegram-bot) · [فارسی](FA-operations-telegram-bot)
+
+
 3x-ui умеет управлять Telegram-ботом для мониторинга, оповещений, резервного
 копирования и удалённого управления. Администраторы получают полный контроль;
 обычные пользователи (привязанные по Telegram ID) могут проверять собственный

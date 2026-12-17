@@ -1,5 +1,8 @@
 # Backup & Restore
 
+**语言 / Language:** [English](EN-operations-backup-restore) · [简体中文](ZH-operations-backup-restore) · [Русский](RU-operations-backup-restore) · [فارسی](FA-operations-backup-restore)
+
+
 Your entire configuration — inbounds, clients, settings — lives in the panel's
 database. Back it up regularly so you can recover or migrate.
 

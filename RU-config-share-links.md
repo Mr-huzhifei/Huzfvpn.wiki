@@ -1,5 +1,8 @@
 # Ссылки для обмена
 
+**语言 / Language:** [Русский](RU-config-share-links) · [简体中文](ZH-config-share-links) · [English](EN-config-share-links) · [فارسی](FA-config-share-links)
+
+
 3x-ui генерирует **ссылку для обмена** (и QR-код) для каждого клиента. Клиентские приложения,
 такие как v2rayNG, Hiddify и Mihomo, импортируют эти ссылки для собственной настройки.
 

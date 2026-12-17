@@ -1,5 +1,8 @@
 # امنیت
 
+**语言 / Language:** [فارسی](FA-operations-security) · [简体中文](ZH-operations-security) · [English](EN-operations-security) · [Русский](RU-operations-security)
+
+
 یک پنل پروکسی هدفی پرارزش است. چند لایه سخت‌سازی تأثیر زیادی دارد.
 
 ## سخت‌سازی پنل

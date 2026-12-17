@@ -1,5 +1,8 @@
 # Update & Uninstall
 
+**语言 / Language:** [English](EN-guide-update-uninstall) · [简体中文](ZH-guide-update-uninstall) · [Русский](RU-guide-update-uninstall) · [فارسی](FA-guide-update-uninstall)
+
+
 After installation, use the `huzf` command to manage the service. Run it without
 arguments to open the interactive menu, or use a supported subcommand for a
 one-shot action.

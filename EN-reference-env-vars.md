@@ -1,5 +1,8 @@
 # Environment Variables
 
+**语言 / Language:** [English](EN-reference-env-vars) · [简体中文](ZH-reference-env-vars) · [Русский](RU-reference-env-vars) · [فارسی](FA-reference-env-vars)
+
+
 3x-ui reads its runtime configuration from `XUI_*` environment variables. On a
 script install the installer writes them to the service environment file
 (`/etc/default/x-ui`, or `/etc/conf.d/x-ui` / `/etc/sysconfig/x-ui` depending on

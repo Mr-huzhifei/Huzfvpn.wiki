@@ -1,5 +1,8 @@
 # 备份与恢复
 
+**语言 / Language:** [简体中文](ZH-operations-backup-restore) · [English](EN-operations-backup-restore) · [Русский](RU-operations-backup-restore) · [فارسی](FA-operations-backup-restore)
+
+
 你的全部配置——入站、客户端、各项设置——都存放在面板的数据库中。
 请定期备份，以便日后恢复或迁移。
 

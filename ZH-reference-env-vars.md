@@ -1,5 +1,8 @@
 # 环境变量
 
+**语言 / Language:** [简体中文](ZH-reference-env-vars) · [English](EN-reference-env-vars) · [Русский](RU-reference-env-vars) · [فارسی](FA-reference-env-vars)
+
+
 Huzf 从 `HUZF_*` 环境变量中读取其运行时配置，旧的 `XUI_*` 变量仍作为兼容回退。
 使用脚本安装时，安装程序会将
 这些变量写入服务环境文件（`/etc/default/huzf`，或视发行版而定的

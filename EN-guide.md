@@ -1,5 +1,8 @@
 # Meet Huzf
 
+**语言 / Language:** [English](EN-guide) · [简体中文](ZH-guide) · [Русский](RU-guide) · [فارسی](FA-guide)
+
+
 **Huzf** is a web panel for deploying and managing proxy services. Configure services, clients, traffic limits, and subscriptions in a browser, and manage multiple servers from one place instead of maintaining every service configuration by hand.
 
 ## How the components fit together

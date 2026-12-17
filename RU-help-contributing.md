@@ -1,5 +1,8 @@
 # Участие в проекте
 
+**语言 / Language:** [Русский](RU-help-contributing) · [简体中文](ZH-help-contributing) · [English](EN-help-contributing) · [فارسی](FA-help-contributing)
+
+
 3x-ui развивается силами сообщества. Мы рады вкладу как в саму панель, так и в
 эту документацию.
 

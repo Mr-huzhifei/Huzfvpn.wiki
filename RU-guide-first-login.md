@@ -1,5 +1,8 @@
 # Первый вход
 
+**语言 / Language:** [Русский](RU-guide-first-login) · [简体中文](ZH-guide-first-login) · [English](EN-guide-first-login) · [فارسی](FA-guide-first-login)
+
+
 После установки ваша первая задача — войти в панель и **защитить её**, прежде
 чем открывать доступ к чему-либо ещё.
 

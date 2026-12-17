@@ -1,5 +1,8 @@
 # First Login
 
+**语言 / Language:** [English](EN-guide-first-login) · [简体中文](ZH-guide-first-login) · [Русский](RU-guide-first-login) · [فارسی](FA-guide-first-login)
+
+
 After installation, log in and **secure the panel** before exposing any other
 services.
 

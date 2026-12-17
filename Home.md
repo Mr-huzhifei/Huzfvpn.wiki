@@ -10,8 +10,8 @@
 
 | 🚀 Get started | 🧩 Configure | 🛠 Operate |
 |:--|:--|:--|
-| [Installation](ZH-guide-installation)<br>Deploy with the installer, Docker or a manual setup. | [Inbound & clients](ZH-config-inbounds)<br>Set up services, users and connection details. | [Multi-node](ZH-operations-multi-node)<br>Manage remote nodes and centralized operations. |
-| [First login & security](ZH-guide-first-login)<br>Secure access before exposing the panel. | [Subscriptions](ZH-config-subscription)<br>Deliver and manage client configurations. | [Troubleshooting](ZH-help-troubleshooting)<br>Diagnose common issues and restore service. |
+| [Installation](EN-guide-installation)<br>Deploy with the installer, Docker or a manual setup. | [Inbound & clients](EN-config-inbounds)<br>Set up services, users and connection details. | [Multi-node](EN-operations-multi-node)<br>Manage remote nodes and centralized operations. |
+| [First login & security](EN-guide-first-login)<br>Secure access before exposing the panel. | [Subscriptions](EN-config-subscription)<br>Deliver and manage client configurations. | [Troubleshooting](EN-help-troubleshooting)<br>Diagnose common issues and restore service. |
 
 ## Huzf at a glance
 

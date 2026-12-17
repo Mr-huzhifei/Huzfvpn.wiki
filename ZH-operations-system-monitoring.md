@@ -1,5 +1,8 @@
 # 系统监控
 
+**语言 / Language:** [简体中文](ZH-operations-system-monitoring) · [English](EN-operations-system-monitoring) · [فارسی](FA-operations-system-monitoring)
+
+
 概览页将当前服务器快照与短时间序列图表结合在一起。它显示 CPU、内存、交换分区、
 存储、网络吞吐量以及打开的 TCP/UDP 连接。打开**系统历史（System history）**
 可查看更多指标，例如数据包、磁盘 I/O、负载平均值和 Xray 在线客户端。

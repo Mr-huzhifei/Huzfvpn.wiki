@@ -1,5 +1,8 @@
 # MASQUE
 
+**语言 / Language:** [English](EN-config-masque) · [简体中文](ZH-config-masque) · [Русский](RU-config-masque) · [فارسی](FA-config-masque)
+
+
 **MASQUE** carries IP packets over HTTP/3 (or HTTP/2) with the CONNECT-IP method, so a
 client gets a full layer-3 tunnel that looks like ordinary HTTPS traffic. xray-core
 serves it natively; 3x-ui offers it as an inbound protocol, an outbound protocol, and the

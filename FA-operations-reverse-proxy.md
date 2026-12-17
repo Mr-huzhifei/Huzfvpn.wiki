@@ -1,5 +1,8 @@
 # پراکسی معکوس
 
+**语言 / Language:** [فارسی](FA-operations-reverse-proxy) · [简体中文](ZH-operations-reverse-proxy) · [English](EN-operations-reverse-proxy) · [Русский](RU-operations-reverse-proxy)
+
+
 پراکسی معکوس به شما امکان می‌دهد پنل و اشتراک را روی یک دامنه تمیز با HTTPS خودکار
 ارائه دهید و پورت‌های واقعی را پشت پورت‌های 80/443 پنهان کنید. ترجیح می‌دهید خودِ
 پنل مستقیماً TLS را مدیریت کند؟ به‌جای آن، گواهی را از طریق

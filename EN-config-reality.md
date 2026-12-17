@@ -1,5 +1,8 @@
 # REALITY
 
+**语言 / Language:** [English](EN-config-reality) · [简体中文](ZH-config-reality) · [Русский](RU-config-reality) · [فارسی](FA-config-reality)
+
+
 **REALITY** is an Xray transport security that disguises your proxy as ordinary
 traffic to a real, popular website. Unlike classic TLS, your server needs **no
 certificate of its own** — it borrows the TLS handshake of the target site

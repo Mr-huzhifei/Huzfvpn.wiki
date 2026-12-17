@@ -1,5 +1,8 @@
 # 出站与路由
 
+**语言 / Language:** [简体中文](ZH-operations-outbounds-routing) · [English](EN-operations-outbounds-routing) · [Русский](RU-operations-outbounds-routing) · [فارسی](FA-operations-outbounds-routing)
+
+
 入站负责接受客户端；**出站**则决定客户端的流量接下来发往何处。
 Huzf 可以让流量经由 Cloudflare WARP、NordVPN、Private Internet Access
 （WireGuard），或从订阅导入的任意出站池转发，

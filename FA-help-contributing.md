@@ -1,5 +1,8 @@
 # مشارکت
 
+**语言 / Language:** [فارسی](FA-help-contributing) · [简体中文](ZH-help-contributing) · [English](EN-help-contributing) · [Русский](RU-help-contributing)
+
+
 3x-ui یک پروژه جامعه‌محور است. مشارکت در پنل و در این مستندات با آغوش باز پذیرفته
 می‌شود.
 

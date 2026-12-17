@@ -1,5 +1,8 @@
 # Обратный прокси
 
+**语言 / Language:** [Русский](RU-operations-reverse-proxy) · [简体中文](ZH-operations-reverse-proxy) · [English](EN-operations-reverse-proxy) · [فارسی](FA-operations-reverse-proxy)
+
+
 Обратный прокси позволяет отдавать панель и подписку на аккуратном домене с
 автоматическим HTTPS и скрывать реальные порты за портами 80/443. Хотите, чтобы
 панель завершала TLS напрямую? Тогда получите сертификат через

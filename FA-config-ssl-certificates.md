@@ -1,5 +1,8 @@
 # گواهی‌های SSL
 
+**语言 / Language:** [فارسی](FA-config-ssl-certificates) · [简体中文](ZH-config-ssl-certificates) · [English](EN-config-ssl-certificates) · [Русский](RU-config-ssl-certificates)
+
+
 یک گواهی TLS به شما امکان می‌دهد **پنل** را روی HTTPS سرویس‌دهی کنید (تا ترافیک ورود و
 API شما رمزگذاری شود) و TLS را روی **ورودی‌ها** خاتمه دهید (VLESS-TLS، Trojan،
 Shadowsocks-TLS و موارد مشابه). سه راه برای به‌دست‌آوردن گواهی وجود دارد:

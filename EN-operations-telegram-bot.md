@@ -1,5 +1,8 @@
 # Telegram Bot
 
+**语言 / Language:** [English](EN-operations-telegram-bot) · [简体中文](ZH-operations-telegram-bot) · [Русский](RU-operations-telegram-bot) · [فارسی](FA-operations-telegram-bot)
+
+
 3x-ui can drive a Telegram bot for monitoring, alerts, backups, and remote
 management. Admins get full control; regular users (linked by Telegram ID) can
 check their own usage and fetch their links and setup guides.
